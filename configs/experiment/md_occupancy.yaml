@@ -1,0 +1,8 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /vars: occupancy
+  - override /model: occupancy
+
+tags: ["upt"]

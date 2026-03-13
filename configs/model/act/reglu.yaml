@@ -1,0 +1,4 @@
+model:
+  act:
+    _target_: src.modules.act.ReGLU
+    _partial_: true

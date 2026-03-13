@@ -1,0 +1,29 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: dam3d_gns_f
+  - override /model: dam3d_gns_f
+  - override /vars: dam3d_gns_f
+  - override /callbacks: dam3d
+
+data:
+  dataset_rel_path: dam3d
+  occupancy_radius: 0.015
+  batch_size: 1
+  num_points_range: ${vars.num_particles}
+  num_points_decode: ${vars.num_particles}
+  random_particles: true
+  overfit_single_trajectory: true
+
+logger:
+  wandb:
+    project: "dam3d_memory"
+    name: gns_f
+
+tags: ["gns_f"]
+
+trainer:
+  accelerator: gpu
+  max_epochs: 3
+  overfit_batches: 10

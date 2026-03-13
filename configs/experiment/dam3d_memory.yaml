@@ -1,0 +1,27 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: dam3d
+  - override /model: dam3d
+  - override /vars: dam3d_memory
+  - override /callbacks: dam3d
+
+logger:
+  wandb:
+    project: "dam3d_memory"
+
+tags: ["upt++"]
+
+trainer:
+  max_epochs: 3
+  overfit_batches: 10
+
+data:
+  stage: autoencoder
+  batch_size: 1
+  num_points_range: ${vars.num_points_range}
+  num_points_decode: ${vars.num_points_decode}
+  n_occupancy: ${vars.n_occupancy}
+  random_particles: true
+  overfit_single_trajectory: true

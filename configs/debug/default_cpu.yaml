@@ -1,0 +1,21 @@
+# @package _global_
+
+defaults:
+  - default
+
+trainer:
+  accelerator: cpu
+  devices: 1
+
+data:
+  train_split: valid
+  eval_split: valid
+
+# Disable lr scheduler
+callbacks:
+  config_lr_scheduler: null
+  learning_rate_monitor: null
+model:
+  scheduler: null
+  # first_stage_model_ckpt: null
+  # first_stage_model_config: ${paths.root_dir}/configs/local/tmp_default_stage1.yaml

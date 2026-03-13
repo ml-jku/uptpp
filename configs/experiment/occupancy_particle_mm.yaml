@@ -1,0 +1,14 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: multi_material
+  - override /model: occupancy_particle
+  - override /vars: occupancy_particle_mm
+
+logger:
+  wandb:
+    project: "mm"
+    name: occupancy
+
+tags: ["ono"]

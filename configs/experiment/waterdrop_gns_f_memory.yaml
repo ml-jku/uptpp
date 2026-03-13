@@ -1,0 +1,29 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: waterdrop_xl_gns_f
+  - override /model: waterdrop_xl_gns_f
+  - override /vars: waterdrop_gns_f_memory
+  - override /callbacks: waterdrop_xl
+
+data:
+  dataset_rel_path: waterdrop
+  occupancy_radius: 0.015
+  batch_size: 1
+  num_points_range: ${vars.num_particles}
+  num_points_decode: ${vars.num_particles}
+  random_particles: true
+  overfit_single_trajectory: true
+
+logger:
+  wandb:
+    project: "waterdrop_memory"
+    name: gns_f
+
+tags: ["gns_f"]
+
+trainer:
+  accelerator: gpu
+  max_epochs: 3
+  overfit_batches: 10

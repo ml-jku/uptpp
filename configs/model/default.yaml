@@ -1,0 +1,8 @@
+defaults:
+  - optimizer@_here_: adamw
+  - loss_function@_here_: occupancy_density_loss
+  - act@_here_: geglu
+  - _self_
+
+_target_: src.models.occupancy_autoencoder.OccupancyAutoencoderLitModule
+num_classes: ${vars.num_classes}

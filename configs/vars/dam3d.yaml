@@ -1,0 +1,18 @@
+defaults:
+  - default
+  - _self_
+
+input_dim: 6 # 2 past velocities in x, y, z
+output_dim: 6 # 2 future velocities
+latent_dim: 192
+num_classes: 2
+num_total_timesteps: 251
+
+pos_scale: 200.0
+
+supernode_radius: 0.15
+supernodes_max_neighbours: 32
+occupancy_radius: 0.05 # 2 * default_connectivity_radius
+
+num_latent_tokens: 512
+n_supernodes: 4096

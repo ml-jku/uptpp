@@ -1,0 +1,10 @@
+defaults:
+  - default
+  - _self_
+
+input_dim: 7 # 2 past velocities in x and y + 3 different particles
+output_dim: 4 # 2 past velocities
+latent_dim: 192
+num_classes: 4
+num_total_timesteps: 1001
+pos_scale: 200.0

@@ -1,0 +1,21 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: waterdrop
+  - override /model: waterdrop_xl
+  - override /vars: waterdrop
+  - override /callbacks: waterdrop_xl
+
+logger:
+  wandb:
+    project: "waterdrop"
+
+tags: ["autoencoder"]
+
+trainer:
+  max_epochs: 10
+  check_val_every_n_epoch: 1
+
+data:
+  stage: autoencoder

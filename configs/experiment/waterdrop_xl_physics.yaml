@@ -1,0 +1,22 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: waterdrop_xl
+  - override /model: waterdrop_xl_physics
+  - override /vars: waterdrop_xl
+  - override /callbacks: waterdrop_xl
+
+logger:
+  wandb:
+    project: "waterdrop_xl_physics"
+
+tags: ["physics"]
+
+trainer:
+  max_epochs: 10
+  check_val_every_n_epoch: 1
+
+data:
+  stage: physics
+  n_jumps: 1

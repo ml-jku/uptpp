@@ -1,0 +1,6 @@
+# @package _global_
+
+data:
+  local_root: /add_your_local_root_here
+  train_split: test
+  eval_split: test

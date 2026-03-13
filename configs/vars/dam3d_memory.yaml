@@ -1,0 +1,25 @@
+defaults:
+  - default
+  - _self_
+
+input_dim: 6 # 2 past velocities in x, y, z
+output_dim: 6 # 2 future velocities
+latent_dim: 192
+num_classes: 2
+num_total_timesteps: 251
+
+pos_scale: 200.0
+
+supernode_radius: 0.15
+supernodes_max_neighbours: 32
+occupancy_radius: 0.05 # 2 * default_connectivity_radius
+
+scale: 1
+
+num_particles: ${eval:'${vars.scale}*4096'}
+num_points_range: ${eval:'int(${vars.num_particles}*0.25)'}
+num_points_decode: ${eval:'int(${vars.num_particles}*0.1)'}
+n_occupancy: ${eval:'int(${vars.num_particles}*0.2)'}
+n_supernodes: ${eval:'int(${vars.num_particles}*0.025)'}
+
+num_latent_tokens: 512

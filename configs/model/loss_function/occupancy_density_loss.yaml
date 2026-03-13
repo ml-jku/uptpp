@@ -1,0 +1,5 @@
+loss_function:
+  _target_: src.modules.losses.OccupancyDensityLoss
+  occ_weight: 1
+  field_weight: 1
+  field_loss_occ_only: False

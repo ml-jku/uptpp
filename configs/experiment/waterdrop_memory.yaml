@@ -1,0 +1,26 @@
+# @package _global_
+
+defaults:
+  - default
+  - override /data: waterdrop
+  - override /model: waterdrop_xl
+  - override /vars: waterdrop_memory
+  - override /callbacks: waterdrop_xl
+
+logger:
+  wandb:
+    project: "waterdrop_memory"
+
+tags: ["upt++"]
+
+trainer:
+  max_epochs: 3
+  overfit_batches: 10
+
+data:
+  stage: autoencoder
+  batch_size: 1
+  num_points_range: ${vars.num_particles}
+  num_points_decode: ${vars.num_particles}
+  random_particles: true
+  overfit_single_trajectory: true

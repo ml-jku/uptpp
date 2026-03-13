@@ -1,0 +1,13 @@
+defaults:
+  - default
+  - _self_
+
+dim: 3
+num_past_vels: 5
+input_dim: 21 # (num_past_velocities + 2) * dim
+edge_input_dim: 4 # dim + 1 (displacement + its magnitude)
+latent_dim: 64
+num_message_passing_steps: 5
+num_total_timesteps: 251
+pos_scale: 200.0
+num_classes: 2

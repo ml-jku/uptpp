@@ -1,0 +1,4 @@
+model:
+  act:
+    _target_: src.modules.act.GEGLU
+    _partial_: true
