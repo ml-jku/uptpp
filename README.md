@@ -17,13 +17,17 @@ Supported domains:
 - **Molecular dynamics** — alanine dipeptide trajectories (`.dcd`/`.pdb` via MDTraj)
 - **Fluid simulations** — dam breaking and water drop (particle-based, multi-material)
 
-Two model families:
-- **OccupancyAutoencoder** — Perceiver encoder/decoder with supernode pooling
-- **GNS_F** — Graph Neural Simulator with encode-process-decode message passing
-
 ## Installation
 
-Requires [uv](https://docs.astral.sh/uv/).
+This project uses [uv](https://docs.astral.sh/uv/) for dependency management — no conda, virtualenv, or manual environment setup needed. uv creates and manages an isolated Python environment automatically.
+
+Install uv (if not already installed):
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+Then install all dependencies:
 
 ```bash
 uv sync
