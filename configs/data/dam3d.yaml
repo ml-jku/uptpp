@@ -1,0 +1,19 @@
+_target_: src.datasets.mm_occ_datamodule.MMDataModule
+dataset_rel_path: dambreak_3d/ds/3D_DAM
+train_split: train
+eval_split: valid
+n_velocities: 2
+n_jump_ahead_timesteps: 10
+n_jumps: 1
+stage: autoencoder
+n_particle_types: 1
+n_supernodes: ${vars.n_supernodes}
+num_points_range: [32768, 65536]
+global_root: ${paths.data_dir}
+seed: 42
+n_occupancy: 32768
+occupancy_radius: ${vars.occupancy_radius}
+batch_size: 8 # 256
+num_workers: 8
+pin_memory: true
+num_points_decode: 16384

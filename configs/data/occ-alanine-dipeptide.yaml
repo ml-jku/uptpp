@@ -1,0 +1,20 @@
+defaults:
+  - density_field@_here_: rbf
+  - _self_
+
+_target_: src.datasets.md_occ_datamodule.MDDataModule
+traj_path: ${paths.data_dir}/alanine-peptide-simple/alanine-dipeptide.dcd
+top_path: ${paths.data_dir}/alanine-peptide-simple/alanine-dipeptide.pdb
+n_points_sample: 500
+occupancy_radius: 0.05
+n_supernodes: 50
+supernodes_max_neighbours: 2
+supernodes_radius: 1.0
+pos_scale: ${vars.pos_scale}
+atom_sampling_std: 0.01
+n_atom_samples: 10
+rand_rotation: True
+atom_pos_in_query: True
+batch_size: 64
+num_workers: 1
+pin_memory: True

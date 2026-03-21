@@ -1,0 +1,19 @@
+_target_: src.datasets.mm_occ_datamodule.MMDataModule
+dataset_rel_path: waterdrop_xl
+train_split: train
+eval_split: valid
+n_velocities: ${vars.num_past_vels}
+n_jump_ahead_timesteps: 1
+n_jumps: 1
+stage: gns_f
+n_particle_types: 1
+n_supernodes: 2 # dummy
+num_points_range: [3, 3] # dummy
+global_root: ${paths.data_dir}
+seed: 42
+n_occupancy: 2 # dummy
+occupancy_radius: 0.01 # default_connectivity_radius
+batch_size: 2 # batch_size=2 means 497000 steps per epoch. We currently log every 10 steps, so 49700 logs per epoch.
+num_workers: ${data.batch_size}
+pin_memory: true
+num_points_decode: 2 # dummy

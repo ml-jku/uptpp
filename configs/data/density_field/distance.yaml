@@ -1,0 +1,2 @@
+density_field:
+  _target_: src.modules.density_field.DistanceDensityField

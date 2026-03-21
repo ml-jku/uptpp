@@ -1,0 +1,3 @@
+density_field:
+  _target_: src.modules.density_field.RBFDensityField
+  sigma: 0.1

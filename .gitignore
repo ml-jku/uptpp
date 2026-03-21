@@ -13,7 +13,7 @@ wheels/
 logs/
 
 # Data directory (symlink target)
-data/
+/data/
 
 # macOS
 .DS_Store

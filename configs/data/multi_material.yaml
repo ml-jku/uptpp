@@ -1,0 +1,18 @@
+_target_: src.datasets.mm_occ_datamodule.MMDataModule
+train_split: train
+eval_split: test
+n_velocities: 2
+n_jump_ahead_timesteps: 10
+n_jumps: 1
+stage: autoencoder
+n_particle_types: 3
+n_supernodes: 256
+num_points_range: [500, 1000]
+global_root: ${paths.data_dir}
+seed: 42
+n_occupancy: 1000
+occupancy_radius: 0.03
+batch_size: 64
+num_workers: 1
+pin_memory: false
+num_points_decode: 500
